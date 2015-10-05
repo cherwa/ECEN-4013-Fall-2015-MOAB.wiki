@@ -19,3 +19,4 @@ Andrew Barrow: Audio/Visual
 
 Block Diagram:
 
+![Block Diagram rev. 1.3](https://cloud.githubusercontent.com/assets/14894725/10295634/94e66220-6b87-11e5-9ea7-716d26c9fbca.png)
