@@ -1,6 +1,6 @@
-Ben Browning: Lead Engineer 
+Ben Browning: Power System
 
-David Harp: Project Manager 
+David Harp: Housing/PCB 
 
 Jia Yang: Infrared Communications 
 
