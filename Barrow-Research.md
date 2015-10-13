@@ -16,9 +16,7 @@ Shape: Rectangular
 
 Datasheet: http://www.mouser.com/ds/2/334/AS04004PO-R-47930.pdf
 
-Store Page: http://www.mouser.com/ProductDetail/PUI-Audio/AS04004PO-
-
-R/?qs=sGAEpiMZZMuTkJYgZlQcSQjjFmMST0FVdj33ZWmk%252bKA%3d
+Store Page: http://www.mouser.com/ProductDetail/PUI-Audio/AS04004PO-R/?qs=sGAEpiMZZMuTkJYgZlQcSQjjFmMST0FVdj33ZWmk%252bKA%3d
 
 ### PUI Audio AS04004PO-2-R
 
@@ -34,9 +32,7 @@ Shape: Rectangular
 
 Datasheet: http://www.mouser.com/ds/2/334/AS04004PO-2-R-54139.pdf
 
-Store Page: http://www.mouser.com/ProductDetail/PUI-Audio/AS04004PO-2-
-
-R/?qs=sGAEpiMZZMuTkJYgZlQcSQjjFmMST0FVt%2fyW0rAd4rk%3d
+Store Page: http://www.mouser.com/ProductDetail/PUI-Audio/AS04004PO-2-R/?qs=sGAEpiMZZMuTkJYgZlQcSQjjFmMST0FVt%2fyW0rAd4rk%3d
 
 ### PUI Audio AS02808MR-2-R
 
@@ -52,9 +48,7 @@ Shape: Round
 
 Datasheet: http://www.mouser.com/ds/2/334/AS02808MR-2-R-64825.pdf
 
-Store Page: http://www.mouser.com/ProductDetail/PUI-Audio/AS02808MR-2-
-
-R/?qs=sGAEpiMZZMuTkJYgZlQcSYrKg4qDmU5c3SvoIj1InEI%3d 
+Store Page: http://www.mouser.com/ProductDetail/PUI-Audio/AS02808MR-2-R/?qs=sGAEpiMZZMuTkJYgZlQcSYrKg4qDmU5c3SvoIj1InEI%3d 
 
 ### PUI Audio AS02508CO-2-WR-R
 
@@ -70,9 +64,7 @@ Shape: Rectangular
 
 Datasheet: http://www.mouser.com/ds/2/334/AS02508CO-2-WR-R-47865.pdf
 
-Store Page: http://www.mouser.com/ProductDetail/PUI-Audio/AS02508CO-2-WR-
-
-R/?qs=sGAEpiMZZMuTkJYgZlQcSQjjFmMST0FVfqRzjQ8zGEo%3d
+Store Page: http://www.mouser.com/ProductDetail/PUI-Audio/AS02508CO-2-WR-R/?qs=sGAEpiMZZMuTkJYgZlQcSQjjFmMST0FVfqRzjQ8zGEo%3d
 
 ## Audio Controller
 
