@@ -2,11 +2,10 @@
 
 # Team Documentation
 [Block Diagrams](https://github.com/cherwa/ECEN-4013-Fall-2015-MOAB/wiki/Block-Diagrams)  
-[Project Gantt Chart](https://github.com/cherwa/ECEN-4013-Fall-2015-MOAB/wiki/Gantt-Chart)  
 [Programming Flow Charts](https://github.com/cherwa/ECEN-4013-Fall-2015-MOAB/wiki/Programming-Flowcharts)  
+[Project Gantt Chart](https://github.com/cherwa/ECEN-4013-Fall-2015-MOAB/wiki/Gantt-Chart)  
 [Project Specifications](http://ecen4013.okstate.edu/docs/project2/fa2015/Fall2015MOAB.pdf)  
-[Team Contract](https://github.com/cherwa/ECEN-4013-Fall-2015-MOAB/wiki/Team-contract)  
-[Warnings](https://github.com/cherwa/ECEN-4013-Fall-2015-MOAB/wiki/Warnings)  
+
 
 
 # Team Members
