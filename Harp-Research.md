@@ -27,63 +27,64 @@
 
 
 
-Types of Foam
+## Types of Foam
 
-Acoustic Foam (Soundproofing)
+### Acoustic Foam (Soundproofing)
   
-•	Expensive ($30+ for our needs)
-•	Available in 1” thin sheets (requires layering)
-•	Generally not flat shapes (eggshell, pyramids, etc.)
+*	Expensive ($30+ for our needs)
+*	Available in 1” thin sheets (requires layering)
+*	Generally not flat shapes (eggshell, pyramids, etc.)
 
-Craft Blocks
+### Craft Blocks
  
-•	Cheap (2” x 4” x 8” blocks are roughly $4)
-•	Cheap (flaky Styrofoam)
+*	Cheap (2” x 4” x 8” blocks are roughly $4)
+*	Cheap (flaky Styrofoam)
 
 
 
-Wet Foam (Floral Arrangments)
+### Wet Foam (Floral Arrangments)
  
-•	Extremely lightweight
-•	Cheap (1” x 4” x 8” blocks are roughly $3)
-•	Probably too soft for our needs
+*	Extremely lightweight
+*	Cheap (1” x 4” x 8” blocks are roughly $3)
+*	Probably too soft for our needs
 
-Kaizen Foam
+### Kaizen Foam
         
-•	Durable
-•	Professional Aesthetic
-•	Longer delivery time (7-10 business days)
-•	Expensive ($30 range)
+*	Durable
+*	Professional Aesthetic
+*	Longer delivery time (7-10 business days)
+*	Expensive ($30 range)
 
 
 
 
-Exercise Rollers
+### Exercise Rollers
  
-•	Medium price range
-•	Commercially available only in 6” diameter (requires more reworking)
-•	Available in a wide variety of sizes and colors
+*	Medium price range
+*	Commercially available only in 6” diameter (requires more reworking)
+*	Available in a wide variety of sizes and colors
 
-Polyether (Aquarium Filter Foam)
+### Polyether (Aquarium Filter Foam)
  
-•	Sturdy
-•	Lots of air volume = low mass
-•	Deforms extremely, then returns to original shape
-•	Medium price range (2” x 4” x 11” block is roughly $8)
+*	Sturdy
+*	Lots of air volume = low mass
+*	Deforms extremely, then returns to original shape
+*	Medium price range (2” x 4” x 11” block is roughly $8)
 
 
 
 
-PCB design:
+## PCB design:
 
-Board must be as small as possible to fit into a cavity in the housing. Less than 2” x 2.5”
-Mounted with Velcro.
-Connecterized plugs for all peripherals (Battery, Speaker, LED array, IR I/O, and RGB input)
-All components must be surface mounted for maximum stability/reliability.
-Components should be as small as possible. 
+* Board must be as small as possible to fit into a cavity in the housing. 
+* Less than 2” x 2.5”
+* Mounted with Velcro.
+* Connecterized plugs for all peripherals (Battery, Speaker, LED array, IR I/O, and RGB input)
+* All components must be surface mounted for maximum stability/reliability.
+* Components should be as small as possible. 
 
  
-Housing Design:
+## Housing Design:
  
 Base Layer. This piece will have a 1.5 pound weight fixed in the bottom of the cavity.
  
