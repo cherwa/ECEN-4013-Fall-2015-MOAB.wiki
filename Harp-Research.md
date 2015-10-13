@@ -1,24 +1,24 @@
-Materials
+## Materials
 
-Aluminum
-* •	Parts can be machined with high precision
-* •	Nearly impossible to fabricate round parts
-* •	Too hard – transmits all vibration directly to circuitry
-* •	Expensive
-* •	Heavy
+### Aluminum
+* 	Parts can be machined with high precision
+* 	Nearly impossible to fabricate round parts
+* 	Too hard – transmits all vibration directly to circuitry
+* 	Expensive
+* 	Heavy
 
-Wood
-•	Cheap
-•	Soft – Dents and deforms to avoid energy on impact
-•	Easier to manufacture rounded parts
-•	Stain/Varnish for aesthetics
-•	Medium to Lightweight
+### Wood
+* 	Cheap
+* 	Soft – Dents and deforms to avoid energy on impact
+* 	Easier to manufacture rounded parts
+* 	Stain/Varnish for aesthetics
+* 	Medium to Lightweight
 
-Plastic Foam
-•	Somewhat more expensive than wood
-•	Less likely to permanently dent/deform than wood
-•	Easy to machine, even for rounded parts
-•	Velcro and Epoxy for temporary and permanent bonds, respectively
+### Plastic Foam
+* 	Somewhat more expensive than wood
+* 	Less likely to permanently dent/deform than wood
+* 	Easy to machine, even for rounded parts
+* 	Velcro and Epoxy for temporary and permanent bonds, respectively
 
 
 
