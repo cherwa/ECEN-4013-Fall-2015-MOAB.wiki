@@ -86,10 +86,14 @@
  
 ## Housing Design:
  
+![Base Layer](https://cloud.githubusercontent.com/assets/14894725/10448378/1607e0fc-7152-11e5-87cc-55490b0f9d78.PNG)
 Base Layer. This piece will have a 1.5 pound weight fixed in the bottom of the cavity.
  
+![Base Insert](https://cloud.githubusercontent.com/assets/14894725/10448377/16071aaa-7152-11e5-84f2-cf62d51d441f.PNG)
 This piece fits over the 1.5 pound weight. It has a cavity to house the battery.
  
+![Top View](https://cloud.githubusercontent.com/assets/14894725/10448375/1606972e-7152-11e5-8247-0e8b57e448e9.PNG)
 The top piece of the housing has a cavity for the main board and through-holes for wiring.
  
+![Top View Alternate](https://cloud.githubusercontent.com/assets/14894725/10448376/1607129e-7152-11e5-8b53-783a52df8f75.PNG)
 The top view of the top piece of the housing shows recessed cavities for the LED screen and speaker.
