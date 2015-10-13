@@ -3,11 +3,11 @@
 ## IR Receiving 
 
 Since IR LED can be received by the IR receiving logic directly, the simple IR logic circuit can be drawn as below.
- 
-Figure 1. Simply IR Receiver Logic 
+ ![Image 1](https://cloud.githubusercontent.com/assets/14894725/10461702/471380a4-71a0-11e5-8833-577423f9ff95.png)
+Figure 1. Simple IR Receiver Logic 
 
 
-IR receiver 
+###IR receiver 
 
 	TSOP 75456WTR	TSOP85356AP5TT
 Foot Print Type	Surface Mount	Surface Mount
@@ -19,11 +19,9 @@ Frequency	30kHz~56kHz	56kHz
 High Level Pulse Width	0.8mS	15mS
 Low Level Pulse Width	0.8mS	15mS
 
-   
-              TSOP85356AP5TT                  		TSOP75456WTR
 
 IR Receiver First Choice: TSOP 75456WTR
-Actually these two receivers have similar characteristic. The only different is their view angle. Considering the view angle and the price, TSOP 75456WTR is the first choice for IR receiver design. The price for each one is $1.78. 
+Actually these two receivers have similar characteristics. The only difference is their view angle. Considering the view angle and the price, TSOP 75456WTR is the first choice for IR receiver design. The price for each one is $1.78. 
 
 
 IR Receive Secondary Choice: TSOP85356AP5TT  
@@ -33,13 +31,13 @@ Useful Datasheet Resources:
 TSOP85356AP5TT: http://www.mouser.com/ds/2/427/tsop85ap-107269.pdf
 TSOP 75456WTR: http://uk.rs-online.com/web/p/ir-receivers/8187697/
 
-IR Emitting
+## IR Emitting
   
-			           IR Emitting using MOSFET
- 
-          				 IR Emitting using BJT
-
-IR LED 
+			          ### IR Emitting using MOSFET
+ ![Image 2](https://cloud.githubusercontent.com/assets/14894725/10461703/47140c0e-71a0-11e5-8cc8-9b1aca7a4d39.png)
+          				### IR Emitting using BJT
+![Image 3](https://cloud.githubusercontent.com/assets/14894725/10461701/47110a9a-71a0-11e5-80f4-385eb351fc6e.png)
+### IR LED 
 	APT1608F3C	720-SFH4247Z
 Max Forward Current 	20mA	70mA
 Forward Voltage	1.2V	1.6V
@@ -47,13 +45,11 @@ Sensitive wavelength	940nm	940nm
 View Angle	120	65
 Cost	0.26	0.64
 
-   
-     	APT1608F3C				720-SFH4247Z
 
 
 IR Emitter First Choice: 720-SFH4247Z
 
-Actually, there is no directly different between these two components. Even though its beam angle is 65 degree, but because of the MOSFET max current, this is the first choice.
+Actually, there is no direct difference between these two components. Even though its beam angle is 65 degrees, but because of the MOSFET max current, this is the first choice.
 
 IR Emitter Secondary Choice: APT1608F3C	
 
