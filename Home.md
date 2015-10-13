@@ -1,7 +1,6 @@
-# Welcome to the MOAB Wiki.
+# Mother Of All Boom!
 
 Here, you'll find information about the development of our Senior Design I project, including block diagrams, component research, prototyping, integration, and sample code.
-
 
 
 ## The Team:
