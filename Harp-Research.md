@@ -1,11 +1,11 @@
 Materials
 
 Aluminum
-•	Parts can be machined with high precision
-•	Nearly impossible to fabricate round parts
-•	Too hard – transmits all vibration directly to circuitry
-•	Expensive
-•	Heavy
+* •	Parts can be machined with high precision
+* •	Nearly impossible to fabricate round parts
+* •	Too hard – transmits all vibration directly to circuitry
+* •	Expensive
+* •	Heavy
 
 Wood
 •	Cheap
