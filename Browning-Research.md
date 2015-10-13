@@ -1,7 +1,7 @@
 # Battery
 
 ## Primary Choice
- 
+ ![Battery 1](https://cloud.githubusercontent.com/assets/14894725/10461225/febefde4-719d-11e5-8e9a-8e81a57812d1.png)
 This Lithium battery (MLP674361) has a slim form factor yet still has 2000mAh at 3.7V nominal. At a reasonable cost of $13.90, it can be reused through every iteration of the design.
 
 
@@ -13,7 +13,7 @@ This Lithium battery (MLP674361) has a slim form factor yet still has 2000mAh at
 
 
 ## Alternative Choice
- 
+  ![Battery 2](https://cloud.githubusercontent.com/assets/14894725/10461224/febcea4a-719d-11e5-96b5-90b3d8e2e155.png)
 This Lithium battery (354) has more than double the capacity of the first selection and cost $19.95. It is 4400mAh at 3.7V. It can still be used with either selected charger.
 
 
@@ -31,10 +31,10 @@ This Lithium battery (354) has more than double the capacity of the first select
 # Charger
 
 ## Primary Choice
-  
+  ![Charger 1](https://cloud.githubusercontent.com/assets/14894725/10461226/febf2a26-719d-11e5-9583-686c3a29fe1e.png)
 This charger (259) will be mounted on the MOAB. It has the ability to charge the battery and supply power simultaneously. It capable of supplying a range of current based on a resistor across the programming pin. For use in the MOAB, a resistor of 1k will be soldered in place to supply a constant charging current of 1000mA to the lithium battery. There is an option to use a thermistor with the MCP73833, however in this design it is not being utilized. There is still the ability to use it if desired.  In the case of the primary battery choice, this charge current is exactly 0.5C (the recommended charge current). This charger will still work with the second choice battery. It will just take longer to charge. The price for this charger is $12.50. It can be reused over every iteration. 
 ## Alternative Choice
-  
+  ![Charger 2](https://cloud.githubusercontent.com/assets/14894725/10461227/fec0bc1a-719d-11e5-99dc-d175c5c70ab0.png)
 This charger (1304) is cheaper at $5.95. It would not be mounted on the MOAB. So, this would not have the potential for damage when being thrown. The max charging rate of 500mA is achieved by soldering a bridge on the back. Even though this is not the recommended charging rate of the batteries, it will just take the batteries longer to charge. It may be un-desirable for the second choice of battery because it would only be charging at about 0.1C. 
 
 
@@ -48,9 +48,7 @@ This charger (1304) is cheaper at $5.95. It would not be mounted on the MOAB. So
 
 # Low Voltage Cutoff
 
-## Circuit
- 
-## Simulation
+![LVC](https://cloud.githubusercontent.com/assets/14894725/10461228/fec0c84a-719d-11e5-886e-4390c4dc3c0f.png)
  
  
 This circuit is designed to stop the batteries from over discharging. The recommended cutoff voltage of the second battery it slightly lower than the first choice. This is negligible though. A comparator is used in order to activate a depletion mode p-channel MOSFET [4]. R1 and R2 create a voltage divider that makes the non-inverting pin 3.0V (cutoff voltage). The battery is connected to the inverting input. Once the battery voltage drops enough, the non-inverting pin voltage surpasses the inverting pin. This results in the output to become high. Once the battery becomes high the hysteresis resistor, R4, give feedback to the non-inverting pin raising its voltage [2]. This locks in the cutoff. R3 was only necessary for the simulation to measure the voltage at the op-amp output. 
@@ -103,5 +101,5 @@ This voltage regulator (TPS63001) cost $3.15. This model has a fixed output volt
 
 ## Alternative Choice
  
- 
+
 This voltage regulator (TPS630242) is $3.47. It has a fixed output voltage of 3.3V but it is also available in packages that are adjustable 2.5V-3.6V. It can handle a max current of 1.5A in boots mode.   This package in not as easy to use as the primary choice. The pins underneath are impossible to troubleshoot.  
