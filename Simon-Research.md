@@ -45,14 +45,14 @@ In practice everything below the red line will not be part of the program loop, 
 Timer Overflow happens every 100mS. Outside of the interrupt the rest of the program is mode selection and setting the countdown timer (TimeVar=100).
  
 ## Timers
-# How interrupts work
+### How interrupts work
 	On a PIC all interrupts move the Program Counter (PC) onto the stack, and shift the PC to the Interrupt Service Routine (ISR). Unlike some processors that have a couple of interrupts, on a pic all interrupts are handled by the same ISR. As all EEs learn in Computer based systems, this is a polled interrupt. Essentially an interrupt occurs and then the program looks through some status variables in order of priority and then handles those service routines. This makes programing a little more difficult but provides the ability to handle multiple simultaneous interrupts, something that is hard to do with separate ISR because typically interrupt protocol is turned off during an ISR.
 Internal
 	Every PIC has an internal timing register that sends an interrupt on overflow. By default every 4 tics of the active oscillator the Timer register increments. That value can be multiplied by a pre-scaler that will increase the number of ticks before the timer increments. Finally that value is multiplied by the resolution of the timer register minus the value that was preloaded into the register. This leaves us with the equation
  (stack exchange)
 	Since the project uses multiple timers and requires delaying the timer when a stun is received, the easiest method is to create a single 100ms timer (the stun delay) instead of making three timers or constantly modifying the timer. Then add a variable that is decremented every time the interrupt comes up or incremented when stunned.
 
-#External 555 timer
+###External 555 timer
 
 	Should internal timers prove unfeasible then the only remaining option would be to utilize an external timing circuit. The most obvious solution is a 555 timer in a mono-stable state.
  
@@ -73,9 +73,9 @@ http://electronics.stackexchange.com/questions/84164/pic-how-to-set-timer0-to-gi
 
  
 ## Serial Communication
-# SPI 
+### SPI 
 	SPI consists of 4 pin types, Serial clock (SClock), Master output Slave input (MoSi), Master input Slave output (MiSo), and slave select (ss). It can be used to control communicate between more than 2 devices if there is a separate SS pin for each slave device. It has the advantage of speed, being able to quickly select the exact device you want and requiring no overhead control to prevent both devices from using the same wire.
-# I2C
+### I2C
 	I2C can be used to communicate with any number of devices using only a Serial data line (SDA), and Serial Clock line (SCL). Because its bidirectional there is data overhead that slows the transmission down but it can simplify hardware for communicating with a several devices.
 The main advantage of I2C is its ability to control a large number of devices with 2 wires, which has made it a very popular method of making cheap LED matrices. Basically a small i2c device is put in charge of a couple of LEDs, these are then daisy-chained into a larger array without significantly increasing the programming overhead. Comparatively an SPI led matrix would require either an unreasonable number of wires or a specialized overall controller and a smaller controller for every couple LEDs. Because it’s more expensive to put together the SPI arrays also tend to be bigger arrays, meaning among half inch arrays the only control option is I2C.
 
