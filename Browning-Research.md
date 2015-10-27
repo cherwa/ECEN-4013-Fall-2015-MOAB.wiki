@@ -37,6 +37,8 @@ This Lithium battery (354) has more than double the capacity of the first select
 This charger (259) will be mounted on the MOAB. It has the ability to charge the battery and supply power simultaneously. It capable of supplying a range of current based on a resistor across the programming pin. For use in the MOAB, a resistor of 1k will be soldered in place to supply a constant charging current of 1000mA to the lithium battery. There is an option to use a thermistor with the MCP73833, however in this design it is not being utilized. There is still the ability to use it if desired.  In the case of the primary battery choice, this charge current is exactly 0.5C (the recommended charge current). This charger will still work with the second choice battery. It will just take longer to charge. The price for this charger is $12.50. It can be reused over every iteration. 
 ## Alternative Choice
   ![Charger 2](https://cloud.githubusercontent.com/assets/14894725/10461227/fec0bc1a-719d-11e5-99dc-d175c5c70ab0.png)
+[Photo Credit](http://www.adafruit.com/products/1304)
+
 This charger (1304) is cheaper at $5.95. It would not be mounted on the MOAB. So, this would not have the potential for damage when being thrown. The max charging rate of 500mA is achieved by soldering a bridge on the back. Even though this is not the recommended charging rate of the batteries, it will just take the batteries longer to charge. It may be un-desirable for the second choice of battery because it would only be charging at about 0.1C. 
 
 
