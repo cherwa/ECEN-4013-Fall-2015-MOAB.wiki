@@ -9,6 +9,7 @@
 
 ##Color Sensor
 ![](https://cloud.githubusercontent.com/assets/14894725/10748264/642a7350-7c2c-11e5-8a11-7c1748b03497.jpg)
+[Photo Credit](http://www.gravitech.us/i2c16coleser.html)
 
 ##Flowchart
 ![](https://cloud.githubusercontent.com/assets/14894725/10748259/640fa110-7c2c-11e5-8676-3b57769e02be.png)
