@@ -1,14 +1,14 @@
-Charger
+##Charger
  ![](https://cloud.githubusercontent.com/assets/14894725/10747596/24d83e5a-7c25-11e5-81bb-e956ae5c48a7.jpg)
 The charger has a 1000 ohm resistor soldered on to make the charging current 1000mA, an appropriate charging rate for this battery. In the final stage of charging, voltage is 4.2V which is exactly as expected.
  
-Battery
+##Battery
 
 ![](https://cloud.githubusercontent.com/assets/14894725/10747597/24dbe244-7c25-11e5-9cdb-5ba6086e66b0.jpg)  
 ![](https://cloud.githubusercontent.com/assets/14894725/10747598/24dfb914-7c25-11e5-999f-b12b923d850e.PNG)
 In order to test the battery life, the voltage regulator was used to create a constant current load. The voltage regulator could not dissipate the heat needed for the constant full load current, so a 280mA (approximately 50%) load current was used, which simulates continuous operating current draw appropriately. The battery supplied 4.7Wh in this test at a current of 280mA. In order to sustain the MOAB for 2 hours, the minimum needed was 2.16Wh, so this system is well within acceptable range.
  
-Voltage Regulator
+##Voltage Regulator
  
  
  ![](https://cloud.githubusercontent.com/assets/14894725/10747600/24eb5f80-7c25-11e5-8a04-c3d43ffb38c4.png)
@@ -17,7 +17,7 @@ Voltage Regulator
 ![](https://cloud.githubusercontent.com/assets/14894725/10747602/24f11100-7c25-11e5-8f80-e50ecf7058ba.PNG)
 When the board was first made, the circuit did not work. A new TPS6001 voltage regulator chip was then soldered on, and it began to perform properly. The voltage regulator is producing a consistent voltage across the battery voltage range the MOAB would be utilizing. Worst case, the output is 20mV higher than desired, but this is still within the acceptable tolerance. The regulator does have a small quirk; if the power supply was hooked up and then turned on, the regulator would fail, but when the power supply was turned on first, then hooked up, the regulator would perform as expected. To eliminate this as a problem, the regulator was tested with the battery, and it performed properly. The voltage regulator supplied a constant 280mA (50% load) without heating up. It was unable to sustain a constant full load current due to heat dissipation problems. However, this is acceptable. It is unreasonable to expect a constant full load current. 
  
-Low Voltage Cutoff
+##Low Voltage Cutoff
  
  ![](https://cloud.githubusercontent.com/assets/14894725/10747603/24f61ad8-7c25-11e5-9f49-34d12ef6fb74.png)
  ![](https://cloud.githubusercontent.com/assets/14894725/10747592/24c63d86-7c25-11e5-8f2d-4a1e013e9e47.png)
