@@ -1,3 +1,11 @@
+##LED Array
+![](https://cloud.githubusercontent.com/assets/14894725/10799349/5bfaba7e-7d7a-11e5-95d7-d1fbe71a808a.JPG)
+![](https://cloud.githubusercontent.com/assets/14894725/10799346/5bec46e2-7d7a-11e5-8ff3-95e23cac1739.JPG)
+
+
+![](https://cloud.githubusercontent.com/assets/14894725/10799347/5bf6e886-7d7a-11e5-946c-1372538c2c3d.JPG)
+This view shows the Audio controller and speaker systems as well.
+
 ##Flowcharts
 ![](https://cloud.githubusercontent.com/assets/14894725/10748761/62995baa-7c31-11e5-9c90-8828880fe349.png)
 
