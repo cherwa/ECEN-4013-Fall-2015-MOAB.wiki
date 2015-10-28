@@ -10,6 +10,8 @@
 ##E-Lighter
 ![](https://cloud.githubusercontent.com/assets/14894725/10799345/5beaeda6-7d7a-11e5-8b70-4088b0e49db6.JPG)
 
+![](https://cloud.githubusercontent.com/assets/14894725/10799351/5bfcf35c-7d7a-11e5-9c4f-5d228380c375.JPG)
+
 ##Color Sensor
 ![](https://cloud.githubusercontent.com/assets/14894725/10748264/642a7350-7c2c-11e5-8a11-7c1748b03497.jpg)
 [Photo Credit](http://www.gravitech.us/i2c16coleser.html)
