@@ -1,5 +1,3 @@
-##Integration I Boards
-
 ![](https://cloud.githubusercontent.com/assets/14894725/10926968/6eee8bb0-8261-11e5-8e76-c4f21ae4f4b2.jpg)
 Low Voltage Cutoff
 
