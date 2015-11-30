@@ -6,3 +6,9 @@ Bottom View of Upper Section of Housing (holds the main control board)
 
 ![](https://cloud.githubusercontent.com/assets/14894725/11461000/d701b8b8-96bf-11e5-9017-8e483f05626f.JPG)
 Top View of Lower Section of Housing (holds the power system)
+
+![](https://cloud.githubusercontent.com/assets/14894725/11465068/1f765c1c-96fb-11e5-8b26-2792935bed62.JPG)
+Top View of Assembled Upper Section of Housing (speaker, video screen, and RGB receiver shown)
+
+![](https://cloud.githubusercontent.com/assets/14894725/11465069/1f828820-96fb-11e5-9765-6eb36575b2b7.JPG)
+Breakout View of Assembled Project
