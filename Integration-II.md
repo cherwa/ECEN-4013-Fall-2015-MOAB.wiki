@@ -12,3 +12,6 @@ Top View of Assembled Upper Section of Housing (speaker, video screen, and RGB r
 
 ![](https://cloud.githubusercontent.com/assets/14894725/11465069/1f828820-96fb-11e5-9765-6eb36575b2b7.JPG)
 Breakout View of Assembled Project
+
+
+[Video Demonstration](https://youtu.be/lnj6D_Dl0MI)
