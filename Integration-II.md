@@ -85,21 +85,21 @@ LED draw_pixel writes a pixel at the x-y coordinates to the
 
 Main Code
 
-#include "GlobalVars.h"
+ #include "GlobalVars.h"
 
-#include "system.h"
+ #include "system.h"
 
-#include "CONU2.h"
+ #include "CONU2.h"
 
-#include "PLIBI2C2.h"
+ #include "PLIBI2C2.h"
 
-#include "LightSensor.h"
+ #include "LightSensor.h"
 
-#include "led.h"
+ #include "led.h"
 
-#include "timer.h"
+ #include "timer.h"
 
-#include "audio.h"
+ #include "audio.h"
 
 int main ( void )
 
